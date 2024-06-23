@@ -1,4 +1,4 @@
-Nhóm 13
+Nhóm 10
 Nội dung: Xây dựng website giới thiệu và đặt hàng thiết bị điện tử trực tuyến
 # Web Deployment:
 
